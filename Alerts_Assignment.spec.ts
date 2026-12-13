@@ -1,8 +1,8 @@
-//16th November 2026
-
-import test, { expect } from "@playwright/test";
+//16th November 2026 - output done
 
 //Simple Alert 
+import test, { expect } from "@playwright/test";
+
 test ("Test to handle Sweet Alert", async({page})=> {
 
 await page.goto("https://leafground.com/alert.xhtml");
@@ -74,7 +74,7 @@ test ("Test to handle Sweet Dialog - Confirmation", async({page})=> {
 });
 
 //Minimize and Maximize
-test ("Test to handle Sweet Modal Dialog", async({page})=> {
+test ("Test to handle Sweet Modal Dialogue", async({page})=> {
 
     await page.goto("https://leafground.com/alert.xhtml");
 
