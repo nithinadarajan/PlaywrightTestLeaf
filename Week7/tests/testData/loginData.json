@@ -1,0 +1,6 @@
+{
+    "baseURL" : "https://leaftaps.com/opentaps/control/main",
+    "afterLoginURL" : "https://leaftaps.com/opentaps/control/login",
+    "username": "Demosalesmanager",
+    "password": "crmsfa"
+}
